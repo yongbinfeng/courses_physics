@@ -902,35 +902,42 @@ footer { padding: 24px 0 64px; color: var(--muted); font-size: 14px; }
       </ol>
     </div>
     <figure class="fig wide">
-      <svg viewBox="0 0 720 250" role="img" aria-label="What symmetry allows and forbids: for a sphere only a radial field; for a long cylinder only a field pointing straight away from the axis; for an infinite plane only a field perpendicular to it, flipping direction across the plane">
-        <g transform="translate(120,115)">
+      <svg viewBox="0 0 720 300" role="img" aria-label="What symmetry allows and forbids: for a sphere only a radial field; for a long cylinder only a field pointing straight away from the axis; for an infinite plane only a field perpendicular to it, flipping direction across the plane. Tilted arrows are crossed out as not allowed.">
+        <g transform="translate(120,135)">
           <circle r="62" style="fill:var(--pos);opacity:.18;stroke:var(--pos);stroke-width:1.5"/>
           <line x1="62" y1="-10" x2="112" y2="-18" class="ef" marker-end="url(#ah-ef)"/>
           <line x1="0" y1="-62" x2="0" y2="-108" class="ef" marker-end="url(#ah-ef)"/>
           <line x1="-44" y1="44" x2="-80" y2="80" class="ef" marker-end="url(#ah-ef)"/>
-          <line x1="44" y1="44" x2="84" y2="22" style="stroke:var(--muted);stroke-width:2;stroke-dasharray:4 3" marker-end="url(#ah-muted)"/>
-          <text x="88" y="38" style="fill:var(--muted);font-size:20px;font-weight:700">✗</text>
+          <line x1="44" y1="44" x2="90" y2="20" style="stroke:var(--muted);stroke-width:2;stroke-dasharray:4 3" marker-end="url(#ah-muted)"/>
+          <path d="M 61.0 26.0 l 12 12 M 73.0 26.0 l -12 12" style="stroke:var(--ink);stroke-width:2.6;stroke-linecap:round"/>
+          <text x="66" y="70" style="fill:var(--muted);font-size:13px">tilted arrow:</text><text x="66" y="86" style="fill:var(--muted);font-size:13px">not allowed</text>
           <text y="128" text-anchor="middle" class="t">sphere: E = E(r) r̂ only</text>
         </g>
-        <g transform="translate(360,115)">
+        <g transform="translate(360,135)">
           <rect x="-110" y="-28" width="220" height="56" rx="10" style="fill:var(--pos);opacity:.18;stroke:var(--pos);stroke-width:1.5"/>
           <line x1="-110" y1="0" x2="110" y2="0" class="thin"/>
           <line x1="-50" y1="-28" x2="-50" y2="-78" class="ef" marker-end="url(#ah-ef)"/><line x1="40" y1="-28" x2="40" y2="-78" class="ef" marker-end="url(#ah-ef)"/>
           <line x1="-50" y1="28" x2="-50" y2="78" class="ef" marker-end="url(#ah-ef)"/><line x1="40" y1="28" x2="40" y2="78" class="ef" marker-end="url(#ah-ef)"/>
-          <line x1="85" y1="-28" x2="118" y2="-66" style="stroke:var(--muted);stroke-width:2;stroke-dasharray:4 3" marker-end="url(#ah-muted)"/>
-          <text x="114" y="-70" style="fill:var(--muted);font-size:20px;font-weight:700">✗</text>
+          <line x1="85" y1="-28" x2="120" y2="-70" style="stroke:var(--muted);stroke-width:2;stroke-dasharray:4 3" marker-end="url(#ah-muted)"/>
+          <path d="M 96.5 -55.0 l 12 12 M 108.5 -55.0 l -12 12" style="stroke:var(--ink);stroke-width:2.6;stroke-linecap:round"/>
+          <text x="118" y="-90" text-anchor="middle" style="fill:var(--muted);font-size:13px">tilted: not allowed</text>
           <text y="128" text-anchor="middle" class="t">long cylinder: E = E(s) ŝ only</text>
         </g>
-        <g transform="translate(600,115)">
+        <g transform="translate(600,135)">
           <path d="M -100 10 L -40 -30 L 100 -30 L 40 10 Z" style="fill:var(--pos);opacity:.18;stroke:var(--pos);stroke-width:1.5"/>
           <line x1="0" y1="-12" x2="0" y2="-80" class="ef" marker-end="url(#ah-ef)"/><line x1="0" y1="-8" x2="0" y2="62" class="ef" marker-end="url(#ah-ef)"/>
           <line x1="50" y1="-12" x2="50" y2="-80" class="ef" marker-end="url(#ah-ef)"/><line x1="-45" y1="-8" x2="-45" y2="62" class="ef" marker-end="url(#ah-ef)"/>
-          <line x1="80" y1="-16" x2="104" y2="-70" style="stroke:var(--muted);stroke-width:2;stroke-dasharray:4 3" marker-end="url(#ah-muted)"/>
-          <text x="98" y="-78" style="fill:var(--muted);font-size:20px;font-weight:700">✗</text>
+          <line x1="80" y1="-16" x2="104" y2="-72" style="stroke:var(--muted);stroke-width:2;stroke-dasharray:4 3" marker-end="url(#ah-muted)"/>
+          <path d="M 86.0 -50.0 l 12 12 M 98.0 -50.0 l -12 12" style="stroke:var(--ink);stroke-width:2.6;stroke-linecap:round"/>
+          <text x="112" y="-96" text-anchor="end" style="fill:var(--muted);font-size:13px">tilted: not allowed</text>
           <text y="128" text-anchor="middle" class="t">plane: E = ±E(z) ẑ only</text>
         </g>
+        <g transform="translate(214,288)">
+          <line x1="0" y1="-5" x2="34" y2="-5" class="ef" marker-end="url(#ah-ef)"/><text x="44" y="0" style="font-size:13px;fill:var(--ink)">allowed by symmetry</text>
+          <line x1="166" y1="-5" x2="214" y2="-5" style="stroke:var(--muted);stroke-width:2;stroke-dasharray:4 3" marker-end="url(#ah-muted)"/><path d="M 178.0 -11.0 l 12 12 M 190.0 -11.0 l -12 12" style="stroke:var(--ink);stroke-width:2.6;stroke-linecap:round"/><text x="226" y="0" style="font-size:13px;fill:var(--ink)">forbidden by symmetry</text>
+        </g>
       </svg>
-      <figcaption>What symmetry allows (red) and forbids (grey ✗). A tilted arrow on the sphere would change if we rotated the sphere about the line to that point, but the sphere would not, so the arrow cannot be there. The same kind of argument (rotate, slide, or flip the charge, which leaves it unchanged) removes every component except the one shown.</figcaption>
+      <figcaption>What symmetry allows (red) and forbids (grey, crossed out). A tilted arrow on the sphere would change if we rotated the sphere about the line to that point, but the sphere would not, so the arrow cannot be there. The same kind of argument (rotate, slide, or flip the charge, which leaves it unchanged) removes every component except the one shown.</figcaption>
     </figure>
     <div class="example">
       <div class="exh"><span class="tag">Example</span><h4>Uniformly charged sphere (charge Q, radius R)</h4></div>
@@ -2443,25 +2450,6 @@ footer { padding: 24px 0 64px; color: var(--muted); font-size: 14px; }
     </div>
   </div>
 
-    <div class="lab" id="w-coils">
-      <div class="lab-head">
-        <div class="eyebrow">Exercise 12 · Field lines of a solenoid and a toroid</div>
-        <h4>Finite solenoid and few-coil toroid</h4>
-        <p><b>Solenoid</b>: a cut through the axis, computed exactly from the rings (field lines are contours of the flux through each loop). Lines are evenly spaced inside, where the field is uniform; they leak out of the ends and spread out outside. Shorten it and the center field drops below \(\mu_0nI\). <b>Toroid</b>: the plane perpendicular to the beam. Each coil crosses it twice, current up (⊙) at the inner radius and down (⊗) at the outer. Between the walls the lines are circles with \(B=\mu_0NI/2\pi r\); with only a few coils the field ripples. Inside the hole and outside, B ≈ 0.</p>
-      </div>
-      <div class="controls">
-        <div class="seg" role="group" aria-label="Geometry">
-          <button data-co="sol" aria-pressed="true">Solenoid</button>
-          <button data-co="tor">Toroid</button>
-        </div>
-        <label class="ctl" for="co-p"><span id="co-plabel">Length / diameter</span> <input id="co-p" type="range" min="0.5" max="6" step="0.1" value="2"><output>2.0</output></label>
-        <button class="btn" data-preset="cms">CMS-like solenoid</button>
-        <button class="btn" data-preset="atlas">ATLAS-like toroid</button>
-      </div>
-      <div class="panel"><canvas aria-label="Field lines of a solenoid or a toroid"></canvas></div>
-      <div class="readout"></div>
-    </div>
-
     <h4 class="subh">Applications: the CMS and ATLAS magnets</h4>
     <div class="prose">
       <p>The two big general-purpose detectors at the LHC measure the momentum of charged particles the way §5.1 describes, from the radius of curvature in a known field, \(p=qBR\). Both chose the geometries we just solved with Ampère's law.</p>
@@ -2473,8 +2461,8 @@ footer { padding: 24px 0 64px; color: var(--muted); font-size: 14px; }
       <div class="cols2">
         <ol class="steps">
           <li><p><span class="k">Ideal estimate.</span> The coil carries about 41.7 MA-turns at its design current, spread over 12.5 m:</p>\[B\approx\mu_0nI=\big(4\pi\times10^{-7}\big)\,\frac{41.7\times10^6\ \text{A}}{12.5\ \text{m}}\approx4.2\ \text{T}\]</li>
-          <li><p><span class="k">Without the yoke.</span> With \(L/D\approx2\), the solenoid formula of §5.3 at the center, with \(\cos\theta_2=-\cos\theta_1=\frac{L/2}{\sqrt{(L/2)^2+R^2}}\approx0.89\), gives \(B=\frac{\mu_0nI}{2}(\cos\theta_2-\cos\theta_1)\approx0.89\,\mu_0nI\): about 3.7 T. Toward the ends the field drops to about half, and the returning flux spreads through the whole cavern (left panel below).</p></li>
-          <li><p><span class="k">With the yoke.</span> \(\nabla\cdot\mathbf B=0\): every field line that crosses the bore must come back. Steel is a far easier path than air, so the yoke collects the returning flux. The field in the bore rises to about 0.98 of \(\mu_0nI\) and stays nearly uniform out to the ends (right panel).</p></li>
+          <li><p><span class="k">Without the yoke.</span> With \(L/D\approx2\), the solenoid formula of §5.3 at the center, with \(\cos\theta_2=-\cos\theta_1=\frac{L/2}{\sqrt{(L/2)^2+R^2}}\approx0.89\), gives \(B=\frac{\mu_0nI}{2}(\cos\theta_2-\cos\theta_1)\approx0.89\,\mu_0nI\): about 3.7 T. Toward the ends the field drops to about half, and the returning flux spreads through the whole cavern (switch the yoke off in Exercise 12).</p></li>
+          <li><p><span class="k">With the yoke.</span> \(\nabla\cdot\mathbf B=0\): every field line that crosses the bore must come back. Steel is a far easier path than air, so the yoke collects the returning flux. The field in the bore rises to about 0.98 of \(\mu_0nI\) and stays nearly uniform out to the ends (Exercise 12).</p></li>
         </ol>
         <ol class="steps" start="4">
           <li><p><span class="k">The field in the steel.</span> The flux through the bore, \(\Phi\approx B\,\pi R^2\approx3.8\times\pi(3)^2\approx110\ \text{Wb}\), has to return through a steel cross-section about twice as large, so B there is about 2 T and points the <i>opposite</i> way.</p></li>
@@ -2482,165 +2470,23 @@ footer { padding: 24px 0 64px; color: var(--muted); font-size: 14px; }
           <li><p><span class="k">Bonus.</span> The steel also keeps the stray field out of the cavern, and it stops everything except muons. Stored energy: about 2.6 GJ (\(B^2/2\mu_0\approx5.7\ \text{MJ/m}^3\) at 3.8 T, times about 350 m³ of bore, is already 2 GJ; Chapter 7).</p></li>
         </ol>
       </div>
-      <div class="pair">
-        <figure class="fig">
-<svg viewBox="0 0 320 298" role="img" aria-label="Computed side cut through a CMS-like solenoid without iron, beam axis horizontal: field lines leave the ends and spread through all of space; the field inside is weaker and sags toward the ends.">
-<clipPath id="clipN"><rect x="2.0" y="34.0" width="315.5" height="233.9" rx="10"/></clipPath>
-<rect x="2.0" y="34.0" width="315.5" height="233.9" rx="10" style="fill:var(--paper);stroke:var(--rule)"/>
-<g clip-path="url(#clipN)">
-<rect x="74.8" y="106.1" width="170.0" height="4.1" style="fill:var(--accent)"/>
-<rect x="74.8" y="191.8" width="170.0" height="4.1" style="fill:var(--accent)"/>
-<polyline points="318.2,173.7 280.1,164.2 263.1,161.0 248.2,159.0 217.6,157.2 159.8,156.7 102.0,157.2 71.4,159.0 56.4,161.0 39.4,164.2 1.3,173.7" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="1.3,128.2 39.4,137.7 56.4,140.9 71.4,142.9 102.0,144.7 159.8,145.3 217.6,144.7 248.2,142.9 263.1,140.9 280.1,137.7 318.2,128.2" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="318.2,196.8 299.2,186.0 280.8,177.0 264.5,170.6 249.5,166.4 235.2,164.1 218.2,162.7 159.8,161.7 101.3,162.7 84.3,164.1 70.0,166.4 55.0,170.6 38.7,177.0 20.4,186.0 1.3,196.8" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="1.3,105.1 20.4,116.0 38.7,124.9 55.0,131.3 70.0,135.5 84.3,137.8 101.3,139.3 159.8,140.3 218.2,139.3 235.2,137.8 249.5,135.5 264.5,131.3 280.8,124.9 299.2,116.0 318.2,105.1" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="318.2,230.4 301.7,211.5 284.4,195.2 268.0,182.9 260.4,178.5 252.9,175.1 239.3,170.9 221.6,168.4 197.2,167.1 159.8,166.6 122.4,167.1 97.9,168.4 80.2,170.9 66.6,175.1 59.1,178.5 51.5,182.9 35.1,195.2 17.8,211.5 1.3,230.4" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="1.3,71.5 17.8,90.4 35.1,106.8 51.5,119.0 59.1,123.4 66.6,126.9 80.2,131.0 97.9,133.6 122.4,134.8 159.8,135.3 197.2,134.8 221.6,133.6 239.3,131.0 252.9,126.9 260.4,123.4 268.0,119.0 284.4,106.8 301.7,90.4 318.2,71.5" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="295.8,268.6 292.9,255.7 289.3,243.4 284.6,231.2 278.9,219.0 272.4,207.4 265.3,197.2 258.8,189.7 252.3,184.3 246.8,181.0 240.7,178.5 233.2,176.4 223.7,174.8 199.2,173.0 159.8,172.3 120.3,173.0 95.8,174.8 86.3,176.4 78.8,178.5 72.7,181.0 67.2,184.3 60.7,189.7 54.2,197.2 47.2,207.4 40.6,219.0 34.9,231.2 30.3,243.4 26.6,255.7 23.7,268.6" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="23.7,33.3 26.6,46.2 30.3,58.5 34.9,70.7 40.6,83.0 47.2,94.5 54.2,104.7 60.7,112.2 67.2,117.6 72.7,120.9 78.8,123.4 86.3,125.5 95.8,127.1 120.3,128.9 159.8,129.6 199.2,128.9 223.7,127.1 233.2,125.5 240.7,123.4 246.8,120.9 252.3,117.6 258.8,112.2 265.3,104.7 272.4,94.5 278.9,83.0 284.6,70.7 289.3,58.5 292.9,46.2 295.8,33.3" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="256.0,268.6 257.8,257.7 258.8,246.8 258.9,235.3 258.0,223.7 256.0,211.5 253.3,201.3 250.5,194.5 246.8,189.5 242.7,186.5 237.3,184.1 229.8,182.1 221.0,180.6 196.5,178.7 159.8,178.0 123.0,178.7 98.6,180.6 89.7,182.1 82.2,184.1 76.8,186.5 72.7,189.5 69.0,194.5 66.2,201.3 63.5,211.5 61.5,223.7 60.7,235.3 60.7,246.8 61.7,257.7 63.6,268.6" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="63.6,33.3 61.7,44.2 60.7,55.1 60.7,66.6 61.5,78.2 63.5,90.4 66.2,100.6 69.0,107.4 72.7,112.4 76.8,115.4 82.2,117.8 89.7,119.9 98.6,121.4 123.0,123.3 159.8,123.9 196.5,123.3 221.0,121.4 229.8,119.9 237.3,117.8 242.7,115.4 246.8,112.4 250.5,107.4 253.3,100.6 256.0,90.4 258.0,78.2 258.9,66.6 258.8,55.1 257.8,44.2 256.0,33.3" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="214.6,268.6 220.4,261.8 226.0,253.6 230.8,244.8 234.9,235.3 238.6,223.9 241.4,212.4 244.0,195.8 243.3,193.1 240.0,190.8 233.9,188.5 226.4,186.7 217.6,185.3 193.8,183.6 159.8,183.0 125.8,183.6 102.0,185.3 93.1,186.7 85.6,188.5 79.5,190.8 76.2,193.1 75.5,195.8 78.2,212.4 80.9,223.9 84.6,235.3 88.7,244.8 93.5,253.6 99.1,261.8 104.9,268.6" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="104.9,33.3 99.1,40.1 93.5,48.3 88.7,57.1 84.6,66.6 80.9,78.0 78.2,89.6 75.5,106.1 76.2,108.8 79.5,111.1 85.6,113.5 93.1,115.3 102.0,116.6 125.8,118.3 159.8,118.9 193.8,118.3 217.6,116.6 226.4,115.3 233.9,113.5 240.0,111.1 243.3,108.8 244.0,106.1 241.4,89.6 238.6,78.0 234.9,66.6 230.8,57.1 226.0,48.3 220.4,40.1 214.6,33.3" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="152.3,246.2 163.8,246.5 174.7,244.8 185.6,241.2 195.8,235.8 205.3,228.7 214.8,219.5 225.7,206.0 233.2,195.8 233.3,194.5 231.3,193.1 227.1,191.9 212.1,189.8 191.7,188.5 164.5,187.9 136.0,188.2 112.8,189.3 95.2,191.4 90.2,192.4 86.9,193.8 86.2,194.5 86.3,195.8 99.2,213.1 107.4,222.4 116.2,230.4 125.1,236.6 133.9,241.2 142.8,244.3 152.3,246.2" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="131.9,113.6 170.6,113.9 204.0,112.8 226.4,110.2 231.3,108.8 232.6,108.1 233.5,106.8 223.0,92.3 214.8,82.4 206.0,73.8 197.2,67.0 187.0,61.3 176.8,57.6 166.6,55.7 155.7,55.4 146.2,56.8 137.3,59.4 128.5,63.4 119.6,68.9 111.5,75.6 104.0,83.2 97.2,91.4 86.3,106.1 86.2,107.4 88.2,108.8 95.8,110.7 111.5,112.5 131.9,113.6" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<path d="M 164.3 156.7 L 156.3 153.1 L 156.3 160.3 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 156.7 L 156.3 153.1 L 156.3 160.3 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 145.3 L 156.3 141.7 L 156.3 148.9 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 145.3 L 156.3 141.7 L 156.3 148.9 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 161.7 L 156.3 158.1 L 156.3 165.3 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 161.7 L 156.3 158.1 L 156.3 165.3 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 140.3 L 156.3 136.7 L 156.3 143.9 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 140.3 L 156.3 136.7 L 156.3 143.9 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 166.6 L 156.3 163.0 L 156.3 170.2 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 166.6 L 156.3 163.0 L 156.3 170.2 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 135.3 L 156.3 131.7 L 156.3 138.9 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 135.3 L 156.3 131.7 L 156.3 138.9 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 172.3 L 156.3 168.7 L 156.3 175.9 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 172.3 L 156.3 168.7 L 156.3 175.9 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 129.6 L 156.3 126.0 L 156.3 133.2 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 129.6 L 156.3 126.0 L 156.3 133.2 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 178.0 L 156.3 174.4 L 156.3 181.6 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 178.0 L 156.3 174.4 L 156.3 181.6 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 123.9 L 156.3 120.3 L 156.3 127.5 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 123.9 L 156.3 120.3 L 156.3 127.5 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 183.0 L 156.3 179.4 L 156.3 186.6 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 183.0 L 156.3 179.4 L 156.3 186.6 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 118.9 L 156.3 115.3 L 156.3 122.5 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 118.9 L 156.3 115.3 L 156.3 122.5 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 246.6 L 163.3 243.0 L 163.3 250.2 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 246.6 L 163.3 243.0 L 163.3 250.2 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 187.9 L 156.3 184.3 L 156.3 191.5 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 187.9 L 156.3 184.3 L 156.3 191.5 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 114.0 L 156.3 110.4 L 156.3 117.6 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 114.0 L 156.3 110.4 L 156.3 117.6 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 55.3 L 163.3 51.7 L 163.3 58.9 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 55.3 L 163.3 51.7 L 163.3 58.9 Z" style="fill:var(--bfield)"/>
-<line x1="6.0" y1="151.0" x2="313.5" y2="151.0" style="stroke:var(--muted);stroke-width:1;stroke-dasharray:3 4"/>
-</g>
-<text x="159.8" y="22" text-anchor="middle" style="font-size:15px;font-weight:600;fill:var(--ink)">Solenoid alone</text>
-<text x="159.8" y="287.9" text-anchor="middle" style="font-size:13px;fill:var(--ink)">center 0.89 μ₀nI · flux spreads everywhere</text>
-</svg>
-        </figure>
-        <figure class="fig">
-<svg viewBox="0 0 320 298" role="img" aria-label="The same solenoid with the steel return yoke: the returning field lines are gathered into the steel, where the field points backward; the field inside is stronger and more uniform.">
-<clipPath id="clipY"><rect x="2.0" y="34.0" width="315.5" height="233.9" rx="10"/></clipPath>
-<rect x="2.0" y="34.0" width="315.5" height="233.9" rx="10" style="fill:var(--paper);stroke:var(--rule)"/>
-<g clip-path="url(#clipY)">
-<rect x="70.0" y="84.3" width="179.5" height="4.1" style="fill:#c3c8d1"/>
-<rect x="70.0" y="213.5" width="179.5" height="4.1" style="fill:#c3c8d1"/>
-<rect x="70.0" y="70.0" width="179.5" height="8.8" style="fill:#c3c8d1"/>
-<rect x="70.0" y="223.0" width="179.5" height="8.8" style="fill:#c3c8d1"/>
-<rect x="70.0" y="55.8" width="179.5" height="8.8" style="fill:#c3c8d1"/>
-<rect x="70.0" y="237.3" width="179.5" height="8.8" style="fill:#c3c8d1"/>
-<rect x="250.2" y="55.8" width="8.2" height="87.0" style="fill:#c3c8d1"/>
-<rect x="250.2" y="159.1" width="8.2" height="87.0" style="fill:#c3c8d1"/>
-<rect x="61.2" y="55.8" width="8.2" height="87.0" style="fill:#c3c8d1"/>
-<rect x="61.2" y="159.1" width="8.2" height="87.0" style="fill:#c3c8d1"/>
-<rect x="263.8" y="55.8" width="8.2" height="87.0" style="fill:#c3c8d1"/>
-<rect x="263.8" y="159.1" width="8.2" height="87.0" style="fill:#c3c8d1"/>
-<rect x="47.6" y="55.8" width="8.2" height="87.0" style="fill:#c3c8d1"/>
-<rect x="47.6" y="159.1" width="8.2" height="87.0" style="fill:#c3c8d1"/>
-<rect x="277.4" y="55.8" width="4.8" height="87.0" style="fill:#c3c8d1"/>
-<rect x="277.4" y="159.1" width="4.8" height="87.0" style="fill:#c3c8d1"/>
-<rect x="37.4" y="55.8" width="4.8" height="87.0" style="fill:#c3c8d1"/>
-<rect x="37.4" y="159.1" width="4.8" height="87.0" style="fill:#c3c8d1"/>
-<rect x="74.8" y="106.1" width="170.0" height="4.1" style="fill:var(--accent)"/>
-<rect x="74.8" y="191.8" width="170.0" height="4.1" style="fill:var(--accent)"/>
-<polyline points="297.9,268.6 294.4,260.4 290.4,253.6 286.0,248.2 281.7,244.8 280.1,240.7 277.4,229.5 272.0,229.4 269.1,204.0 267.0,192.4 263.8,183.5 258.4,183.2 257.5,167.3 256.7,163.9 255.0,161.4 248.8,157.9 242.7,157.0 159.8,156.4 76.8,157.0 70.7,157.9 64.6,161.4 62.8,163.9 62.0,167.3 61.2,183.2 55.7,183.5 52.6,192.4 50.4,204.0 47.6,229.4 42.1,229.5 39.4,240.7 37.8,244.8 33.5,248.2 29.1,253.6 25.1,260.4 21.6,268.6" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="21.6,33.3 25.1,41.5 29.1,48.3 33.5,53.7 37.8,57.1 39.4,61.2 42.1,72.4 47.6,72.5 50.4,97.9 52.6,109.5 55.7,118.4 61.2,118.8 62.0,134.6 62.8,138.0 64.6,140.5 70.7,144.0 76.8,144.9 159.8,145.5 242.7,144.9 248.8,144.0 255.0,140.5 256.7,138.0 257.5,134.6 258.4,118.8 263.8,118.4 267.0,109.5 269.1,97.9 272.0,72.5 277.4,72.4 280.1,61.2 281.7,57.1 286.0,53.7 290.4,48.3 294.4,41.5 297.9,33.3" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="69.3,247.6 70.7,247.3 71.3,246.2 76.8,245.9 159.8,245.7 242.7,245.9 248.2,246.2 248.8,247.3 250.2,247.6 251.4,246.2 254.9,245.5 256.3,244.7 257.3,242.8 257.8,238.7 257.8,187.7 257.0,176.1 255.3,168.6 253.3,165.2 250.2,162.4 239.3,162.0 201.2,161.3 140.0,161.2 97.9,161.5 69.3,162.4 66.6,164.8 64.9,167.3 62.7,174.8 61.7,188.4 61.4,215.6 61.6,236.0 62.2,242.8 63.4,244.8 68.1,246.2 69.3,247.6" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="85.0,140.1 184.2,140.7 250.2,139.5 253.3,136.7 255.3,133.3 256.6,128.5 257.4,122.4 258.0,107.4 258.1,78.9 257.8,63.9 257.0,58.3 255.6,56.8 251.4,55.8 250.9,54.8 249.5,54.3 248.2,55.8 243.4,56.0 159.8,56.2 76.1,56.0 71.3,55.8 70.0,54.3 68.6,54.8 68.1,55.8 63.9,56.8 62.5,58.3 61.9,61.2 61.4,77.5 61.7,114.9 62.4,124.4 63.4,130.6 65.7,136.0 69.3,139.5 85.0,140.1" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="68.6,244.4 221.0,244.2 250.2,244.6 253.5,242.8 255.3,240.0 256.3,235.8 257.1,227.1 257.5,210.1 257.1,191.1 256.1,180.9 254.3,173.7 252.4,170.0 250.2,167.3 208.0,166.2 159.8,165.9 111.5,166.2 69.3,167.3 65.9,172.1 63.8,178.8 62.6,189.0 62.1,204.7 62.3,224.4 63.3,236.6 64.8,241.4 66.6,243.3 68.6,244.4" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="93.8,135.3 182.2,136.0 250.2,134.6 252.9,131.1 254.9,126.5 256.2,120.4 257.0,112.9 257.2,78.2 256.4,66.6 255.1,61.2 253.5,59.2 250.2,57.3 182.9,57.7 69.3,57.3 68.1,57.8 65.3,59.8 63.9,62.6 62.4,76.2 62.4,110.2 63.3,120.4 64.9,127.2 66.7,131.2 69.3,134.6 93.8,135.3" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="69.3,241.5 250.2,241.5 252.3,239.4 253.7,236.0 255.3,227.8 256.0,220.3 256.0,194.5 255.1,186.3 253.4,179.5 250.2,173.2 221.6,172.1 186.3,171.5 134.6,171.4 69.3,173.2 66.3,178.8 64.4,186.3 63.5,195.2 63.2,208.8 63.6,222.4 64.6,230.5 66.5,238.0 69.3,241.5" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="100.6,129.9 136.0,130.5 187.0,130.5 250.2,128.7 252.7,124.4 254.3,119.6 255.5,112.9 256.1,104.7 256.4,91.1 255.9,78.9 254.8,70.7 253.0,63.9 250.2,60.4 246.1,60.3 69.3,60.4 66.8,63.2 65.6,66.6 64.0,75.5 63.3,85.7 63.7,110.2 64.9,118.3 66.9,124.4 69.3,128.7 100.6,129.9" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="72.7,238.0 208.7,238.2 242.7,238.1 248.8,237.7 250.2,237.3 252.9,228.5 254.5,218.3 254.7,198.6 254.1,191.8 252.8,185.6 250.2,179.3 216.2,177.5 178.8,176.9 127.8,177.0 100.6,177.6 69.3,179.3 66.9,185.0 65.4,192.4 64.6,202.6 64.8,214.9 65.9,225.8 69.1,236.6 69.3,237.3 72.7,238.0" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="104.7,124.5 142.1,125.1 192.4,124.9 219.6,124.3 250.2,122.6 252.4,117.6 253.9,111.5 254.7,104.0 254.9,93.8 253.9,77.5 250.2,64.6 242.7,63.8 159.8,63.7 76.8,63.8 69.3,64.6 65.7,77.5 64.6,93.8 64.8,104.0 65.7,111.5 67.1,117.6 69.3,122.6 104.7,124.5" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="141.4,229.2 250.2,228.9 252.3,222.4 253.4,208.8 252.8,195.2 250.5,185.6 250.2,184.9 221.6,182.6 172.0,181.6 108.1,182.2 90.4,183.0 69.3,184.9 66.8,194.5 66.1,208.1 67.2,222.4 69.3,228.9 141.4,229.2" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="106.7,119.7 147.5,120.3 198.5,120.1 225.0,119.1 250.2,117.0 252.4,109.5 253.3,100.0 253.3,88.4 251.7,76.8 250.2,73.0 69.3,73.0 67.2,79.6 66.1,93.8 66.8,107.4 69.3,117.0 106.7,119.7" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="109.4,224.4 189.7,224.6 240.0,223.9 248.8,223.3 250.2,222.8 251.6,211.5 251.5,200.6 250.4,192.4 250.2,191.5 240.7,189.4 233.2,188.3 216.9,187.2 193.8,186.6 114.9,186.8 91.8,187.8 77.5,189.7 69.3,191.8 68.2,198.6 67.8,208.1 69.3,222.8 74.8,223.8 109.4,224.4" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<polyline points="108.1,114.9 157.0,115.6 208.7,115.0 234.6,113.4 250.2,110.4 251.3,104.0 251.7,93.8 250.2,79.2 247.5,78.3 242.0,78.1 172.0,77.2 107.4,77.5 70.7,78.6 69.3,79.2 67.9,90.4 68.1,102.7 69.3,110.4 84.3,113.4 108.1,114.9" style="fill:none;stroke:var(--bfield);stroke-width:1.3"/>
-<path d="M 164.3 156.4 L 156.3 152.8 L 156.3 160.0 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 156.4 L 156.3 152.8 L 156.3 160.0 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 145.5 L 156.3 141.9 L 156.3 149.1 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 145.5 L 156.3 141.9 L 156.3 149.1 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 245.7 L 163.3 242.1 L 163.3 249.3 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 245.7 L 163.3 242.1 L 163.3 249.3 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 161.2 L 156.3 157.6 L 156.3 164.8 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 161.2 L 156.3 157.6 L 156.3 164.8 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 140.8 L 156.3 137.2 L 156.3 144.4 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 140.8 L 156.3 137.2 L 156.3 144.4 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 56.2 L 163.3 52.6 L 163.3 59.8 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 56.2 L 163.3 52.6 L 163.3 59.8 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 244.2 L 163.3 240.6 L 163.3 247.8 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 244.2 L 163.3 240.6 L 163.3 247.8 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 165.9 L 156.3 162.3 L 156.3 169.5 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 165.9 L 156.3 162.3 L 156.3 169.5 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 136.0 L 156.3 132.4 L 156.3 139.6 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 136.0 L 156.3 132.4 L 156.3 139.6 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 57.7 L 163.3 54.1 L 163.3 61.3 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 57.7 L 163.3 54.1 L 163.3 61.3 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 241.7 L 163.3 238.1 L 163.3 245.3 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 241.7 L 163.3 238.1 L 163.3 245.3 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 171.4 L 156.3 167.8 L 156.3 175.0 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 171.4 L 156.3 167.8 L 156.3 175.0 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 130.6 L 156.3 127.0 L 156.3 134.2 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 130.6 L 156.3 127.0 L 156.3 134.2 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 60.2 L 163.3 56.6 L 163.3 63.8 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 60.2 L 163.3 56.6 L 163.3 63.8 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 238.3 L 163.3 234.7 L 163.3 241.9 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 238.3 L 163.3 234.7 L 163.3 241.9 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 176.8 L 156.3 173.2 L 156.3 180.4 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 176.8 L 156.3 173.2 L 156.3 180.4 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 125.1 L 156.3 121.5 L 156.3 128.7 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 125.1 L 156.3 121.5 L 156.3 128.7 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 63.7 L 163.3 60.1 L 163.3 67.3 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 63.7 L 163.3 60.1 L 163.3 67.3 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 229.2 L 163.3 225.6 L 163.3 232.8 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 229.2 L 163.3 225.6 L 163.3 232.8 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 181.6 L 156.3 178.0 L 156.3 185.2 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 181.6 L 156.3 178.0 L 156.3 185.2 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 120.4 L 156.3 116.8 L 156.3 124.0 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 120.4 L 156.3 116.8 L 156.3 124.0 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 72.7 L 163.3 69.1 L 163.3 76.3 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 72.7 L 163.3 69.1 L 163.3 76.3 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 224.7 L 163.3 221.1 L 163.3 228.3 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 224.7 L 163.3 221.1 L 163.3 228.3 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 186.3 L 156.3 182.7 L 156.3 189.9 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 186.3 L 156.3 182.7 L 156.3 189.9 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 115.6 L 156.3 112.0 L 156.3 119.2 Z" style="fill:var(--bfield)"/>
-<path d="M 164.3 115.6 L 156.3 112.0 L 156.3 119.2 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 77.2 L 163.3 73.6 L 163.3 80.8 Z" style="fill:var(--bfield)"/>
-<path d="M 155.3 77.2 L 163.3 73.6 L 163.3 80.8 Z" style="fill:var(--bfield)"/>
-<line x1="6.0" y1="151.0" x2="313.5" y2="151.0" style="stroke:var(--muted);stroke-width:1;stroke-dasharray:3 4"/>
-</g>
-<text x="159.8" y="22" text-anchor="middle" style="font-size:15px;font-weight:600;fill:var(--ink)">With the steel return yoke</text>
-<text x="159.8" y="287.9" text-anchor="middle" style="font-size:13px;fill:var(--ink)">center 0.98 μ₀nI · steel ≈ −0.45 μ₀nI</text>
-</svg>
-        </figure>
+      <div class="lab" id="w-cms">
+        <div class="lab-head">
+          <div class="eyebrow">Exercise 12 · <span class="tag3d">3D</span> The CMS magnet, with and without its return yoke</div>
+          <h4>Where the returning flux goes</h4>
+          <p>The front half is cut away. Amber: the coil. Grey: the steel yoke (three barrel layers and three endcap disks on each side). Teal: field lines computed for the same coil current with and without the steel (an axisymmetric model with linear steel; geometry simplified from CMS). Both cases show the same set of lines, spaced evenly in radius at the center. The beam runs left to right. Drag to rotate.</p>
+        </div>
+        <div class="controls">
+          <div class="seg" role="group" aria-label="Return yoke">
+            <button data-cy="yoke" aria-pressed="true">With the steel yoke</button>
+            <button data-cy="free">Solenoid alone</button>
+          </div>
+          <button class="btn" id="cms-mu">Hide the muon</button>
+          <button class="btn auto3d">Auto-rotate</button>
+        </div>
+        <div class="panel"><canvas class="c3d" aria-label="3D cutaway of the CMS solenoid and steel yoke with computed magnetic field lines"></canvas></div>
+        <div class="readout"></div>
       </div>
-      <p class="figcap">Computed field lines in a cut through the beam axis (dashed), for the same coil current. Both panels draw the same set of field lines (the same flux values), spaced evenly in radius at the center. Coil in amber, steel in grey. An axisymmetric model with linear steel; geometry simplified from CMS.</p>
     </div>
 
     <div class="example">
@@ -2649,7 +2495,7 @@ footer { padding: 24px 0 64px; color: var(--muted); font-size: 14px; }
       <div class="cols2">
         <ol class="steps">
           <li><p><span class="k">Central solenoid</span>: 2 T along the beam, 5.3 m long, 2.46 m bore, 7.73 kA. Ideal estimate of the winding density: \(n=B/\mu_0I\approx\frac{2}{(4\pi\times10^{-7})(7730)}\approx206\) turns per meter, about 1,100 turns. Cross-check: 9 km of conductor over a circumference of \(\pi\times2.5\ \text{m}\approx7.9\ \text{m}\) is also about 1,100 turns. Its flux returns through the steel of the hadronic calorimeter around it.</p></li>
-          <li><p><span class="k">Barrel toroid</span>: 8 racetrack coils, 25.3 m long, from about 9.4 m to 20.1 m in diameter, 20.5 kA each. From Example ④, \(B=\mu_0NI/2\pi s\), so the field falls by about a factor 2 from the inner to the outer edge. With only 8 coils it also ripples strongly in φ (try 8 coils in Exercise 12): from about 0.2 to 2.5 T, roughly 0.5 T typical.</p></li>
+          <li><p><span class="k">Barrel toroid</span>: 8 racetrack coils, 25.3 m long, from about 9.4 m to 20.1 m in diameter, 20.5 kA each. From Example ④, \(B=\mu_0NI/2\pi s\), so the field falls by about a factor 2 from the inner to the outer edge. With only 8 coils it also ripples strongly in φ: from about 0.2 to 2.5 T, roughly 0.5 T typical.</p></li>
         </ol>
         <ol class="steps" start="3">
           <li><p><span class="k">Two fields, two bending planes.</span> The solenoid's B is along the beam, so tracks curve in the transverse plane. The toroid's B circles the beam, so muons bend in the plane containing the beam (r–z). Exercise 13 shows both on one muon.</p></li>
@@ -2661,7 +2507,7 @@ footer { padding: 24px 0 64px; color: var(--muted); font-size: 14px; }
         <div class="lab-head">
           <div class="eyebrow">Exercise 13 · <span class="tag3d">3D</span> The ATLAS magnet system</div>
           <h4>A solenoid inside a toroid</h4>
-          <p>Amber: the coils (cones show the current). Teal: B. Inside, the solenoid's field runs along the beam and returns through the calorimeter steel (grey). Outside, the toroid's field circles the beam between its 8 coils and is zero inside the coils' inner edge. The red track is a positive muon from the collision point: it curves in the transverse plane inside the solenoid, flies straight in between, and bends in the r–z plane inside the toroid. Schematic, not to scale (the toroid is really about 8 times larger than the solenoid). Drag to rotate.</p>
+          <p>Amber: the coils (cones show the current). Teal: B. Inside, the solenoid's field runs along the beam and returns through the calorimeter steel (grey). Outside, the toroid's field circles the beam between its 8 coils and is zero inside the coils' inner edge. The red track is a positive muon from the collision point: it curves in the transverse plane inside the solenoid, flies straight in between, and bends in the r–z plane inside the toroid. Schematic, not to scale (the toroid is really about 8 times larger than the solenoid). The beam runs left to right. Drag to rotate.</p>
         </div>
         <div class="controls">
           <div class="seg" role="group" aria-label="Magnets shown">
@@ -2670,7 +2516,7 @@ footer { padding: 24px 0 64px; color: var(--muted); font-size: 14px; }
             <button data-at="tor">Toroid only</button>
           </div>
           <button class="btn" id="at-mu">Hide the muon</button>
-          <button class="btn auto3d">Stop rotating</button>
+          <button class="btn auto3d">Auto-rotate</button>
         </div>
         <div class="panel"><canvas class="c3d" aria-label="3D view of the ATLAS central solenoid and barrel toroid with their magnetic fields"></canvas></div>
       </div>
@@ -4340,7 +4186,7 @@ if (document.fonts && document.fonts.ready) document.fonts.ready.then(redrawAll)
 'use strict';
 const tok = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const labs = ['w-charges3d', 'w-gauss3d', 'w-gauss', 'w-land', 'w-sphere3d', 'w-bs3d', 'w-amp', 'w-atlas'];
+const labs = ['w-charges3d', 'w-gauss3d', 'w-gauss', 'w-land', 'w-sphere3d', 'w-bs3d', 'w-amp', 'w-cms', 'w-atlas'];
 if (typeof THREE === 'undefined') {
   labs.forEach(id => { const r = document.getElementById(id); if (r) { const c = r.querySelector('canvas'); const p = document.createElement('p'); p.className = 'note'; p.style.padding = '16px 18px'; p.textContent = 'The 3D view needs the three.js library, which did not load. Reload the page to try again.'; c.replaceWith(p); } });
   return;
@@ -5037,12 +4883,80 @@ new MutationObserver(rebuildAll).observe(document.documentElement, { attributes:
   v.init = build;
 })();
 
+/* ============ Exercise 12: CMS magnet, 3D ============ */
+(function () {
+  const root = document.getElementById('w-cms'); if (!root) return;
+  const cv = root.querySelector('canvas.c3d'); if (!cv) return;
+  const out = root.querySelector('.readout');
+  const LINES = {"yoke":{"paths":[[[-6.7,-6.96],[4.05,-6.93],[6.65,-6.97],[6.88,-6.9],[7.05,-6.77],[7.14,-6.55],[7.21,-5.4],[7.18,-2.65],[7.11,-1.95],[6.99,-1.45],[6.65,-0.99],[0.0,-0.9],[-6.65,-0.99],[-6.91,-1.3],[-7.09,-1.8],[-7.18,-2.6],[-7.21,-3.9],[-7.14,-6.5],[-7.03,-6.8],[-6.7,-6.96]],[[-5.2,0.95],[1.6,0.9],[6.65,0.99],[6.85,1.2],[7.0,1.49],[7.16,2.4],[7.21,5.35],[7.17,6.3],[7.09,6.7],[6.95,6.86],[6.65,6.97],[0.0,6.93],[-6.65,6.97],[-6.9,6.89],[-7.05,6.77],[-7.14,6.55],[-7.2,5.55],[-7.19,2.85],[-7.04,1.6],[-6.88,1.25],[-6.65,0.99],[-5.2,0.95]],[[-6.65,-6.81],[6.65,-6.81],[6.85,-6.67],[6.98,-6.45],[7.13,-5.4],[7.13,-3.1],[7.06,-2.4],[6.93,-1.85],[6.65,-1.36],[0.0,-1.25],[-6.65,-1.36],[-6.9,-1.77],[-7.05,-2.32],[-7.16,-4.3],[-7.13,-5.45],[-7.03,-6.25],[-6.91,-6.6],[-6.65,-6.81]],[[-4.65,1.3],[1.75,1.25],[6.65,1.36],[6.85,1.65],[6.98,2.0],[7.13,3.05],[7.13,5.3],[6.96,6.5],[6.85,6.67],[6.65,6.81],[-6.65,6.81],[-6.85,6.67],[-6.98,6.45],[-7.13,5.4],[-7.13,3.1],[-7.06,2.4],[-6.93,1.85],[-6.65,1.36],[-4.65,1.3]],[[-6.5,-6.6],[6.65,-6.59],[6.8,-6.4],[6.88,-6.15],[7.06,-4.95],[7.05,-3.25],[6.87,-2.2],[6.65,-1.74],[4.4,-1.65],[-2.0,-1.61],[-6.65,-1.74],[-6.87,-2.2],[-7.0,-2.75],[-7.07,-4.6],[-7.01,-5.5],[-6.85,-6.25],[-6.69,-6.55],[-6.5,-6.6]],[[-4.3,1.65],[2.05,1.61],[6.65,1.74],[6.94,2.45],[7.07,3.55],[7.04,5.3],[6.82,6.35],[6.65,6.59],[6.25,6.61],[-6.65,6.59],[-6.82,6.35],[-6.96,5.8],[-7.08,4.55],[-7.02,2.9],[-6.92,2.35],[-6.77,1.95],[-6.65,1.74],[-4.3,1.65]],[[-6.65,-6.07],[-6.48,-5.95],[-6.0,-5.94],[6.2,-5.94],[6.48,-5.95],[6.65,-6.07],[6.87,-5.45],[6.96,-4.6],[6.95,-3.45],[6.84,-2.7],[6.65,-2.2],[4.2,-2.06],[-2.4,-2.01],[-6.65,-2.2],[-6.9,-3.0],[-6.97,-4.2],[-6.89,-5.35],[-6.65,-6.07]],[[-4.0,2.05],[2.55,2.02],[6.65,2.2],[6.86,2.8],[6.96,3.65],[6.95,4.75],[6.8,5.7],[6.65,6.07],[6.48,5.95],[6.0,5.94],[-6.2,5.94],[-6.48,5.95],[-6.65,6.07],[-6.89,5.35],[-6.97,4.2],[-6.9,3.0],[-6.65,2.2],[-4.0,2.05]],[[-3.7,-5.65],[6.65,-5.62],[6.76,-5.25],[6.85,-4.4],[6.83,-3.45],[6.73,-2.85],[6.65,-2.62],[4.85,-2.45],[2.65,-2.37],[-3.45,-2.39],[-5.1,-2.46],[-6.65,-2.62],[-6.8,-3.25],[-6.85,-4.2],[-6.77,-5.2],[-6.65,-5.62],[-3.7,-5.65]],[[-3.85,2.4],[3.05,2.38],[5.0,2.46],[6.65,2.62],[6.79,3.15],[6.85,3.85],[6.84,4.6],[6.73,5.4],[6.65,5.62],[6.35,5.62],[-0.25,5.66],[-6.65,5.62],[-6.77,5.2],[-6.85,4.2],[-6.8,3.25],[-6.65,2.62],[-3.85,2.4]]],"arrows":[[-6.94,-1],[-0.9,1],[-0.9,1],[0.91,1],[6.93,-1],[6.93,-1],[-6.81,-1],[-1.25,1],[-1.25,1],[1.26,1],[6.81,-1],[-6.6,-1],[-1.62,1],[1.62,1],[6.6,-1],[-5.94,-1],[-2.03,1],[2.03,1],[5.94,-1],[-5.64,-1],[-2.38,1],[2.39,1],[5.66,-1]]},"free":{"paths":[[[11.1,-3.84],[9.86,-2.95],[8.65,-2.22],[7.57,-1.7],[6.55,-1.36],[5.55,-1.16],[4.3,-1.03],[0.0,-0.94],[-4.3,-1.03],[-5.55,-1.16],[-6.55,-1.36],[-7.57,-1.7],[-8.65,-2.22],[-9.86,-2.95],[-11.1,-3.84]],[[-11.1,3.84],[-9.86,2.95],[-8.65,2.22],[-7.57,1.7],[-6.55,1.36],[-5.55,1.16],[-4.3,1.03],[0.0,0.94],[4.3,1.03],[5.55,1.16],[6.55,1.36],[7.57,1.7],[8.65,2.22],[9.86,2.95],[11.1,3.84]],[[11.1,-6.66],[10.13,-5.15],[8.99,-3.75],[7.88,-2.7],[6.8,-2.0],[5.85,-1.67],[4.6,-1.46],[2.75,-1.35],[0.0,-1.31],[-2.75,-1.35],[-4.6,-1.46],[-5.85,-1.67],[-6.8,-2.0],[-7.88,-2.7],[-8.99,-3.75],[-10.13,-5.15],[-11.1,-6.66]],[[-11.1,6.66],[-10.13,5.15],[-8.99,3.75],[-7.88,2.7],[-6.8,2.0],[-5.85,1.67],[-4.6,1.46],[-2.75,1.35],[0.0,1.31],[2.75,1.35],[4.6,1.46],[5.85,1.67],[6.8,2.0],[7.88,2.7],[8.99,3.75],[10.13,5.15],[11.1,6.66]],[[9.3,-9.6],[9.25,-8.65],[9.12,-7.65],[8.89,-6.65],[8.58,-5.65],[8.17,-4.65],[7.73,-3.8],[7.29,-3.15],[6.82,-2.65],[6.45,-2.39],[6.0,-2.17],[4.75,-1.88],[2.9,-1.73],[0.0,-1.68],[-2.9,-1.73],[-4.75,-1.88],[-6.0,-2.17],[-6.45,-2.39],[-6.82,-2.65],[-7.29,-3.15],[-7.73,-3.8],[-8.17,-4.65],[-8.58,-5.65],[-8.89,-6.65],[-9.12,-7.65],[-9.25,-8.65],[-9.3,-9.6]],[[-9.3,9.6],[-9.25,8.65],[-9.12,7.65],[-8.89,6.65],[-8.58,5.65],[-8.17,4.65],[-7.73,3.8],[-7.29,3.15],[-6.82,2.65],[-6.45,2.39],[-6.0,2.17],[-4.75,1.88],[-2.9,1.73],[0.0,1.68],[2.9,1.73],[4.75,1.88],[6.0,2.17],[6.45,2.39],[6.82,2.65],[7.29,3.15],[7.73,3.8],[8.17,4.65],[8.58,5.65],[8.89,6.65],[9.12,7.65],[9.25,8.65],[9.3,9.6]],[[5.91,-9.6],[6.25,-8.82],[6.51,-8.0],[6.7,-7.15],[6.8,-6.25],[6.83,-5.25],[6.76,-4.3],[6.61,-3.5],[6.39,-3.0],[6.15,-2.78],[5.75,-2.58],[4.55,-2.29],[2.75,-2.14],[0.0,-2.09],[-2.75,-2.14],[-4.55,-2.29],[-5.75,-2.58],[-6.15,-2.78],[-6.39,-3.0],[-6.61,-3.5],[-6.76,-4.3],[-6.83,-5.25],[-6.8,-6.25],[-6.7,-7.15],[-6.51,-8.0],[-6.25,-8.82],[-5.91,-9.6]],[[-5.91,9.6],[-6.25,8.82],[-6.51,8.0],[-6.7,7.15],[-6.8,6.25],[-6.83,5.25],[-6.76,4.3],[-6.61,3.5],[-6.39,3.0],[-6.15,2.78],[-5.75,2.58],[-4.55,2.29],[-2.75,2.14],[0.0,2.09],[2.75,2.14],[4.55,2.29],[5.75,2.58],[6.15,2.78],[6.39,3.0],[6.61,3.5],[6.76,4.3],[6.83,5.25],[6.8,6.25],[6.7,7.15],[6.51,8.0],[6.25,8.82],[5.91,9.6]],[[-0.4,-9.4],[0.7,-9.37],[1.8,-9.08],[2.8,-8.57],[3.7,-7.84],[4.5,-6.89],[5.15,-5.77],[5.55,-4.81],[6.04,-3.3],[5.98,-3.1],[5.25,-2.81],[4.05,-2.61],[2.35,-2.5],[0.0,-2.46],[-2.35,-2.5],[-4.05,-2.61],[-5.25,-2.81],[-5.98,-3.1],[-6.04,-3.3],[-5.25,-5.55],[-4.69,-6.6],[-4.0,-7.53],[-3.2,-8.28],[-2.35,-8.83],[-1.4,-9.22],[-0.4,-9.4]],[[-2.4,2.5],[1.05,2.47],[3.75,2.58],[5.4,2.85],[5.91,3.05],[6.05,3.25],[5.52,4.9],[5.01,6.05],[4.35,7.1],[3.6,7.94],[2.7,8.63],[1.7,9.12],[0.65,9.38],[-0.45,9.4],[-1.4,9.22],[-2.35,8.83],[-3.2,8.28],[-3.95,7.58],[-4.6,6.74],[-5.14,5.8],[-5.55,4.81],[-6.04,3.3],[-6.02,3.15],[-5.9,3.04],[-5.05,2.76],[-3.9,2.59],[-2.4,2.5]]],"arrows":[[-0.94,1],[-0.94,1],[0.94,1],[0.94,1],[-1.31,1],[-1.31,1],[1.31,1],[1.31,1],[-1.68,1],[-1.68,1],[1.68,1],[1.68,1],[-2.09,1],[-2.09,1],[2.09,1],[2.09,1],[-2.46,1],[-2.46,1],[2.48,1]]}};
+  const v = View3D(cv, { dist: 26, ph: Math.PI / 2, th: -1.0, aspect: 0.6, aspectN: 0.85 });
+  v.setAuto(false); autoButton(root, v);
+  let yoke = true, muon = true;
+  const S = 1 / 1.4, V = (x, y, z) => new THREE.Vector3(x, y, z);
+  const BAR = [[4.6, 4.9], [5.3, 5.95], [6.35, 7.0]], CAP = [[6.65, 7.25], [7.65, 8.25], [8.65, 9.0]];
+  const blocks = [];
+  BAR.forEach(([a, b]) => blocks.push([-6.6, 6.6, a, b]));
+  CAP.forEach(([a, b]) => { blocks.push([a, b, 0.6, 7.0]); blocks.push([-b, -a, 0.6, 7.0]); });
+  function half(g, z1, z2, r1, r2, color, op) {
+    const pts = [new THREE.Vector2(r1 * S, z1 * S), new THREE.Vector2(r2 * S, z1 * S), new THREE.Vector2(r2 * S, z2 * S), new THREE.Vector2(r1 * S, z2 * S), new THREE.Vector2(r1 * S, z1 * S)];
+    const geo = new THREE.LatheGeometry(pts, 48, Math.PI, Math.PI); geo.rotateZ(-Math.PI / 2);
+    g.add(new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ color, transparent: true, opacity: op, depthWrite: false, side: THREE.DoubleSide })));
+    for (const sg of [1, -1]) {
+      const pg = new THREE.PlaneGeometry((z2 - z1) * S, (r2 - r1) * S); pg.rotateX(Math.PI / 2);
+      const m = new THREE.Mesh(pg, new THREE.MeshBasicMaterial({ color, transparent: true, opacity: Math.min(1, op * 2.4), depthWrite: false, side: THREE.DoubleSide }));
+      m.position.set((z1 + z2) / 2 * S, 0, sg * (r1 + r2) / 2 * S); g.add(m);
+    }
+  }
+  function field(y, z) {   // transverse plane x = 0, for the muon
+    const r = Math.hypot(y, z) / S;
+    if (r < 3.0) return 3.8;
+    if (yoke) for (const [a, b] of BAR) if (r > a && r < b) return -1.8;
+    return 0;
+  }
+  function muonTrack() {
+    let p = [0, 0], d = [-Math.cos(0.9), Math.sin(0.9)]; const pts = [[0, 0, 0]], ds = 0.01, k = 0.3 / 4.0 / S;
+    for (let i = 0; i < 4000; i++) {
+      const B = field(p[0], p[1]);
+      const c = k * B * ds; d = [d[0] + c * d[1], d[1] - c * d[0]]; const n = Math.hypot(d[0], d[1]); d = [d[0] / n, d[1] / n];
+      p = [p[0] + ds * d[0], p[1] + ds * d[1]];
+      if (i % 4 === 0) pts.push([0, p[0], p[1]]);
+      if (Math.hypot(p[0], p[1]) > 7.6 * S) break;
+    }
+    return pts;
+  }
+  function build() {
+    clearGroup(v.group); const g = v.group;
+    const acc = col('--accent'), bf = col('--bfield'), mut = col('--muted'), mu = col('--pos');
+    tube(g, [[-11 * S, 0, 0], [11 * S, 0, 0]], mut, 0.02, 0);
+    half(g, -6.25, 6.25, 3.0, 3.3, acc, 0.45);
+    if (yoke) blocks.forEach(([z1, z2, r1, r2]) => half(g, z1, z2, r1, r2, new THREE.Color('#7d8694'), 0.2));
+    const L = LINES[yoke ? 'yoke' : 'free'];
+    for (const p of L.paths) {
+      tube(g, p.map(([z, r]) => [z * S, 0, r * S]), bf, 0.03, 0);
+      const back = p.filter(([z, r]) => r > 0).map(([z, r]) => [z * S, r * S, 0]);
+      if (back.length > 2) polyline(g, back, bf, 0.4);
+    }
+    for (const [r, sgn] of L.arrows) cone(g, V(0, 0, r * S), V(sgn, 0, 0), bf, 0.09);
+    if (muon) tube(g, muonTrack(), mu, 0.05, 0);
+    v.render();
+    out.textContent = yoke
+      ? 'With the yoke: B at the center = 0.98 μ₀nI, nearly uniform out to the ends of the coil. All the returning flux runs backward through the steel, about 2 T. The muon (red, in the plane perpendicular to the beam) bends one way inside the coil and back the other way in the steel.'
+      : 'Without the yoke: B at the center = 0.89 μ₀nI, and it sags toward the ends. The returning flux spreads through the whole hall, so the field outside is weak and the muon only bends inside the coil.';
+  }
+  segGroup(root, 'cy', m => { yoke = m === 'yoke'; if (v.inited) build(); });
+  const mb = root.querySelector('#cms-mu');
+  if (mb) mb.addEventListener('click', () => { muon = !muon; mb.textContent = muon ? 'Hide the muon' : 'Show a muon'; if (v.inited) build(); });
+  rebuilders.push(() => v.inited && build());
+  v.init = build;
+})();
+
 /* ============ Exercise 13: ATLAS magnets, 3D ============ */
 (function () {
   const root = document.getElementById('w-atlas'); if (!root) return;
   const cv = root.querySelector('canvas.c3d'); if (!cv) return;
-  const v = View3D(cv, { dist: 22, ph: 1.05, th: -1.75, aspect: 0.62, aspectN: 0.85 });
-  autoButton(root, v);
+  const v = View3D(cv, { dist: 22, ph: Math.PI / 2, th: -1.0, aspect: 0.6, aspectN: 0.85 });
+  v.group.rotation.y = Math.PI / 2;
+  v.setAuto(false); autoButton(root, v);
   let show = 'both', muon = true;
   const V = (x, y, z) => new THREE.Vector3(x, y, z);
   const Rs = 0.75, Ls = 1.5, Ra = 2.0, Rb = 4.2, Lt = 4.6, Bsol = 1.0, Btor = 0.75;
